@@ -1,0 +1,28 @@
+{
+  "name": "sumit-real-estate",
+  "version": "1.0.0",
+  "private": true,
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "dev": "next dev --webpack",
+    "build": "next build --webpack",
+    "format": "prettier --write src supabase/functions",
+    "preview": "npx serve@14 out",
+    "test": "node tests/smoke.mjs"
+  },
+  "dependencies": {
+    "next": "16.5.3",
+    "react": "19.3.1",
+    "react-dom": "19.3.1",
+    "@supabase/supabase-js": "2.121.0"
+  },
+  "devDependencies": {
+    "tailwindcss": "4.3.5",
+    "@tailwindcss/postcss": "4.3.5",
+    "postcss": "8.5.35",
+    "prettier": "3.10.3",
+    "esbuild": "0.28.2"
+  }
+}

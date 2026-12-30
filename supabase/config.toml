@@ -1,0 +1,4 @@
+project_id = "sumit-real-estate"
+[functions.admin-customers]
+verify_jwt = false
+entrypoint = "./functions/admin-customers/index.js"

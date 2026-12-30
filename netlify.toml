@@ -1,0 +1,16 @@
+[build]
+  command = "npm run build"
+  publish = "out"
+
+[build.environment]
+  NODE_VERSION = "22"
+
+[[redirects]]
+  from = "/property/*"
+  to = "/index.html"
+  status = 200
+
+[[redirects]]
+  from = "/visit/*"
+  to = "/index.html"
+  status = 200
